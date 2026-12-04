@@ -1,4 +1,3 @@
-# Retail-transactions-and-anomaly-analysis
 # Retail Transactions & Ad-Hoc Anomaly Analysis
 
 ## 📌 Project Overview
