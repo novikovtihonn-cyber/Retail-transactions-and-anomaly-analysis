@@ -17,6 +17,6 @@ This project consists of two analytical tasks simulating real-world marketing an
 * **Top-5 Orders by Total Revenue:** The highest-grossing orders in the dataset are **`581483`**, **`541431`**, **`574941`**, **`576365`**, and **`556444`**.
 
 ## 📂 Repository Structure
-* `retail_transactions_analysis.ipynb` — Jupyter Notebook with data preprocessing, segmentation, and revenue calculations.
+* `Retail.ipynb` — Jupyter Notebook with data preprocessing, segmentation, and revenue calculations.
 * `README.md` — Project documentation and key analytical takeaways.
 
